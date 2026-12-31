@@ -56,3 +56,7 @@
 .team-card h3{margin:14px 0 3px}.team-card .team-role{margin:0;color:var(--muted);font-size:14px}
 
 .team-portrait{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;background:#171712}
+
+.partner-link{color:#145a92;text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.18em}
+.partner-link:hover{color:#0b416d}
+.partner-link:focus-visible{outline:2px solid #145a92;outline-offset:3px;border-radius:2px}
